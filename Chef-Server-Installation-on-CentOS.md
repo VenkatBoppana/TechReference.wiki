@@ -1,4 +1,4 @@
-Welcome to the VenkatWiki wiki!
+Welcome to the Venkat wiki!
 
 # Chef Server installation
 
